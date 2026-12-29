@@ -1,6 +1,5 @@
 baseURL = 'https://technat.ch'
 title = "Nathanael Liechti"
-theme = 'm10c'
 
 [params]
   author = "Nathanael Liechti"
