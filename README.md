@@ -9,6 +9,3 @@ Hi I'm technat. Kubernetes Platform Engineer, CS Student, minimalist, perfection
 - 💬 Ask me about Go, Terraform, CI/CD and **Kubernetes** or take a look at my [Website](https://technat.ch)
 - 📫 You can reach me on [CNCF Slack](https://cloud-native.slack.com) or by [Mail](mailto:technat@technat.ch)
 - ⚡ Fun fact: Seems like someone has already taken the username "technat", so it was necessary to mention that technat isn´t the same as **the**-technat
-
-
-<img src="https://www.credly.com/badges/950c6958-92df-4648-9eb3-223590c0d956/public_url" alt="Golden Kubestronaut" width="300" height="200">
