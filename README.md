@@ -11,5 +11,4 @@ Hi I'm technat. Kubernetes Platform Engineer, CS Student, minimalist, perfection
 - ⚡ Fun fact: Seems like someone has already taken the username "technat", so it was necessary to mention that technat isn´t the same as **the**-technat
 
 
-
-[![Golden Kubestronaut](https://images.credly.com/size/340x340/images/1dba0197-1013-4f23-8918-9479f77172d6/blob)](https://www.credly.com/badges/950c6958-92df-4648-9eb3-223590c0d956/public_url)
+<img src="https://images.credly.com/size/340x340/images/1dba0197-1013-4f23-8918-9479f77172d6/blob)](https://www.credly.com/badges/950c6958-92df-4648-9eb3-223590c0d956/public_url" alt="Golden Kubestronaut" width="300" height="200">
